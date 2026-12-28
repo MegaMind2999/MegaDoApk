@@ -28,7 +28,7 @@
 <header>
   <span class="eyebrow">MegaDo</span>
   <h1>Privacy Policy</h1>
-  <p>Last updated: November 25, 2026</p>
+  <p>Last updated: December 28, 2026</p>
 </header>
 <article>
 <p>MegaDo is a personal to-do, notes and reminders app for Android, with a companion app for Windows. It has no accounts of its own, no ads, no analytics and no server. This page explains what data the app handles and where it goes.</p>
@@ -73,7 +73,12 @@
 </ul>
 
 <h2>PC remote, remote desktop and Wake PC</h2>
-<p>These tools talk directly to your own PC over your local network. Pairing details (the PC's name, local address, network card address and remote desktop password) come from the QR code you scan in MegaDo for Windows and are stored only on your phone. On Windows, Phone remote is off until you turn it on; it then listens on your local network and accepts only a phone that sends the pairing code. Remote desktop connects to the remote desktop server built into MegaDo for Windows, which is off until you turn it on. It then listens on your local network and accepts a connection only with its permanent password or a one-time password that changes after each session, and it shares the screen, mouse, keyboard and clipboard only during a connection you or someone you gave the password to opened. If you install the optional "MegaDo Remote Desktop" service, the server also works before anyone signs in, and Windows Firewall is opened for your local network only. Nothing goes through the internet or to the developer.</p>
+<p>These tools talk directly to your own PC over your local network. Pairing details (the PC's name, local address, network card address and remote desktop password) come from the QR code you scan in MegaDo for Windows and are stored only on your phone. On Windows, Phone remote is off until you turn it on; it then listens on your local network and accepts only a phone that sends the pairing code. Remote desktop connects to the remote desktop server built into MegaDo for Windows, which is off until you turn it on. It then listens on your local network and accepts a connection only with its permanent password or a one-time password that changes after each session, and it shares the screen, mouse, keyboard and clipboard only during a connection you or someone you gave the password to opened. If you install the optional "MegaDo Remote Desktop" service, the server also works before anyone signs in, and Windows Firewall is opened for your local network only. On a network that Windows calls public, the server doesn't answer anyone unless you allow that network. If you let someone copy files, that works only while they have the screen open with the permanent or one-time password. Except for the link for friends described below, nothing goes through the internet, and nothing goes to the developer.</p>
+
+<h2>Sharing a screen, browser access and the link for friends</h2>
+<p>On Android, Tools → Share screen shows your phone's screen to people you give the address and password to. Android asks for your consent every time you start it, and a notification stays visible while it runs. Viewers can tap and type only if you turn on MegaDo's accessibility service in Android's settings. MegaDo uses that service only to carry out the taps, swipes, typing and clipboard of viewers you allowed to control the phone; it doesn't collect or store what is on the screen. On Windows, Browser access shows the PC's screen the same way and is off until you turn it on.</p>
+<p>On your local network, remote desktop, Share screen and Browser access aren't encrypted, so use them only on networks you trust.</p>
+<p>The link for friends is off until you turn it on. It makes a temporary web address through Cloudflare's tunnel service, so while it's on, the screen, keyboard, mouse and clipboard data of people who open it pass through Cloudflare. It's encrypted on the way to and from Cloudflare, but Cloudflare could technically read it, and it sees your IP address and the visitors'. <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare's privacy policy</a> applies. On Windows, MegaDo first downloads Cloudflare's cloudflared program from GitHub when you ask it to. Nothing is recorded, and nothing is sent to the developer.</p>
 
 <h2>App updates</h2>
 <p>Once a day, and when you tap "Check for updates", MegaDo (on Android and Windows) asks GitHub for the latest release of the app. No personal data is sent with this request. Downloaded updates are installed only after you confirm.</p>

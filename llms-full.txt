@@ -1,6 +1,6 @@
 # MegaDo: full details
 
-> Tasks, notes and reminders for Android and Windows with alarms, location reminders, rich notes (photos, drawings, voice, Markdown, document scanning, PDF export), water, food, sleep and heart-rate tracking, 79 tools (offline translation, a photo editor, offline speech to text with live captions, QR scanner, prayer times, market prices, PC remote and remote desktop, calculators and more) and Google Drive sync between devices.
+> Tasks, notes and reminders for Android and Windows with alarms, location reminders, rich notes (photos, drawings, voice, Markdown, document scanning, PDF export), water, food, sleep and heart-rate tracking, 83 tools (offline translation, a photo editor, offline speech to text with live captions, QR scanner, prayer times, market prices, PC remote and remote desktop, calculators and more) and Google Drive sync between devices.
 
 - Website: https://megamind2999.github.io/MegaDoApk/
 - Latest APK: https://github.com/MegaMind2999/MegaDoApk/releases/latest/download/MegaDo.apk
@@ -37,12 +37,13 @@
 - Light & signals: Flashlight with strobe, SOS and Morse, NFC tag reader, and a QR code maker for links and Wi-Fi. The Morse translator can even read light flashes with the camera.
 - Time & focus: Pomodoro focus timer linked to your tasks, breathing exercises, a chess clock, and countdowns to the dates that matter.
 - Prayer: Prayer times for your location with an optional azan reminder, and the Qibla direction. Works offline too.
-- Calculate & convert: Scientific calculator, unit converter, tip & percent, dates, color picker, GPA, BMI, loan, time zones, Roman numerals, and a code converter (binary, hex, Base64 and more).
+- Calculate & convert: MegaMath (a scientific calculator that graphs and solves math step by step, also from a photo), unit converter, tip & percent, dates, color picker, GPA, BMI, loan, time zones, Roman numerals, and a code converter (binary, hex, Base64 and more).
 - Money & markets: A currency converter for 160 currencies, USD/EGP and other currencies, gold per gram, EGX 30/70/100 and world markets with charts. Get a price notification at the times you choose.
 - Generate & count: Random numbers, dice and coin, spin the wheel, team splitter, score keeper, tally counters and a password generator.
-- Text: Word counter (Arabic too), case converter, text to speech, a Morse translator and a hash generator (MD5, SHA-256).
+- Text: Word counter (Arabic too), an endless whiteboard, case converter, text to speech, a Morse translator and a hash generator (MD5, SHA-256).
 - Device & network: Battery health and charging, network and Wi-Fi details, ping and DNS tools, a Wi-Fi analyzer, GPS status, a Bluetooth finder for lost earbuds, a LAN scanner, a screen test, a phone checkup, storage cleanup, an internet speed test, and full device info.
-- Your PC: Use your phone as a touchpad and keyboard for your PC, see and control its screen with the remote desktop built into MegaDo for Windows (nothing else to install), switch it on from the couch (Wake PC) or lock, sleep and shut it down (PC power), and chat with it to pass text and files both ways without keeping anything. Pair once by scanning a QR code from MegaDo for Windows; everything goes encrypted over your own Wi-Fi.
+- Your PC: Use your phone as a touchpad and keyboard for your PC, see and control its screen with the remote desktop built into MegaDo for Windows (nothing else to install), use the phone as its webcam and microphone, keep folders copied to it, switch it on from the couch (Wake PC) or lock, sleep and shut it down (PC power), and chat with it to pass text and files both ways without keeping anything. Pair once by scanning a QR code from MegaDo for Windows. It all stays on your own Wi-Fi, and all of it but the remote desktop is encrypted.
+- Share your screen: Show this phone's screen to a PC, another phone or any web browser, and let them control it if you want. The other side needs only an address and a password. For friends who are far away, turn on a private web link (through Cloudflare); it ends when you stop sharing. MegaDo for Windows can share the PC's screen the same way.
 - Repeat & nag: Hourly, daily, weekly on chosen days, monthly or yearly, with an end date. “Keep reminding me” re-alerts until you tick it off.
 
 ## FAQ
@@ -61,7 +62,7 @@ MegaDo checks for a new version once a day and offers to download and install it
 
 ### Is there a Windows version?
 
-Yes. Download MegaDo for Windows (Windows 10 and 11). The installer lets you install it just for you, or for everyone on the PC in Program Files (that needs admin rights), and lets you choose the folder. It has Today, tasks and lists, the calendar, notes, alarms, reminders and 66 of the tools, and stays in step with your phone through the same Google Drive sync: sign in with the same Google account on both. Reminders and the optional azan ring on the PC while MegaDo runs; it can start with Windows and wait in the tray. Location reminders ring on your phone. It updates itself like the Android app.
+Yes. Download MegaDo for Windows (Windows 10 and 11). The installer lets you install it just for you, or for everyone on the PC in Program Files (that needs admin rights), and lets you choose the folder. It has Today, tasks and lists, the calendar, notes, alarms, reminders and 69 of the tools, and stays in step with your phone through the same Google Drive sync: sign in with the same Google account on both. Reminders and the optional azan ring on the PC while MegaDo runs; it can start with Windows and wait in the tray. Location reminders ring on your phone. It updates itself like the Android app.
 
 ### Where do prayer times come from?
 
@@ -73,7 +74,11 @@ From Yahoo Finance's public market data, fetched by the app itself with no accou
 
 ### How do the PC remote and remote desktop work?
 
-In MegaDo for Windows, open Tools → Phone remote, turn it on and scan its QR code with Tools → PC remote on your phone. Your phone then works as a touchpad and keyboard for the PC over your own Wi-Fi; nothing goes through the internet. Remote desktop shows and controls the PC's screen with the remote desktop server built into MegaDo for Windows: turn it on in Phone remote, and the same QR code pairs your phone with a permanent password. To help someone once, give them a one-time password that changes after each session. Another PC with MegaDo can connect too, from Tools → Remote desktop. Install the optional “MegaDo Remote Desktop” service (one admin prompt) to also reach the sign-in and lock screens and admin prompts, even when MegaDo is closed. A PC that supports Wake-on-LAN can be switched on with Wake PC.
+In MegaDo for Windows, open Tools → Phone remote, turn it on and scan its QR code with Tools → PC remote on your phone. Your phone then works as a touchpad and keyboard for the PC over your own Wi-Fi; nothing goes through the internet. Remote desktop shows and controls the PC's screen with the remote desktop server built into MegaDo for Windows: turn it on in Phone remote, and the same QR code pairs your phone with a permanent password. To help someone once, give them a one-time password that changes after each session. Another PC with MegaDo can connect too, from Tools → Remote desktop, and copy files both ways while it sees the screen. Someone without MegaDo can use a web browser: turn on Browser access and give them the address and its password, or turn on the friends link to be reached from anywhere. You can also set a password that only lets people watch. Install the optional “MegaDo Remote Desktop” service (one admin prompt) to also reach the sign-in and lock screens and admin prompts, even when MegaDo is closed. A PC that supports Wake-on-LAN can be switched on with Wake PC.
+
+### Can I share my phone's screen, or let a friend help me from far away?
+
+Yes. Open Tools → Share screen on the phone and tap Share my screen; Android asks you first, every time. On the same Wi-Fi, MegaDo for Windows, any VNC viewer or any web browser can connect with the password shown. For someone far away, turn on Link for friends: MegaDo makes a private web address through Cloudflare that opens in any browser, also when you're on mobile data. Viewers can control the phone only if you turn on MegaDo's accessibility service, and you can leave them watching only. The link goes away when you stop sharing. On your own network the picture isn't encrypted, so share on Wi-Fi you trust; the friends link is encrypted up to Cloudflare, which passes the picture on.
 
 ### How does live transcription work?
 

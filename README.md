@@ -4,7 +4,7 @@
 
 <h1 align="center">MegaDo</h1>
 
-<p align="center"><b>To-do list, notes, reminders, health and 79 tools for Android and Windows</b><br>
+<p align="center"><b>To-do list, notes, reminders, health and 83 tools for Android and Windows</b><br>
 Alarms with snooze · clock with repeating timers · location reminders · notes with photos, drawings, voice and Markdown · document scanner · water, food and sleep · offline translation · photo editor · market prices · PC remote · sync through your own Google Drive</p>
 
 <p align="center">
@@ -25,7 +25,7 @@ Alarms with snooze · clock with repeating timers · location reminders · notes
 
 MegaDo puts your to-do list, your notes, your reminders and your clock in one place. Type or say a task in plain words like *"Call mom tomorrow 5pm high"* and MegaDo fills in the date, time, priority and reminder. Choose how loudly each reminder gets your attention, from a quiet notification to a full-screen alarm, snooze it for as long as you like, or have it remind you when you arrive somewhere instead of at a time.
 
-Notes can mix text, checklists, photos, hand drawings, voice recordings and Markdown, and a photo of a page becomes a clean scan. Health keeps track of water, food, sleep and heart rate. A Tools tab holds 79 handy tools, from a QR scanner and prayer times to offline translation, a photo editor, live captions, market prices and a remote desktop for your PC. Everything lives on your device, and if you use more than one, MegaDo keeps your phone, tablet and PC in sync through a hidden folder in your own Google Drive.
+Notes can mix text, checklists, photos, hand drawings, voice recordings and Markdown, and a photo of a page becomes a clean scan. Health keeps track of water, food, sleep and heart rate. A Tools tab holds 83 handy tools, from a QR scanner and prayer times to offline translation, a photo editor, live captions, market prices and a remote desktop for your PC. Everything lives on your device, and if you use more than one, MegaDo keeps your phone, tablet and PC in sync through a hidden folder in your own Google Drive.
 
 <p align="center">
   <img src="screenshots/today.jpg" width="200" alt="Today screen with progress, streak, pinned tools and habits">
@@ -104,7 +104,7 @@ Notes can mix text, checklists, photos, hand drawings, voice recordings and Mark
 - Export a note as PDF
 - Pin, color, tag and archive
 
-**Tools (79)**
+**Tools (83)**
 - Translate (new): offline translation with Firefox's translation models; download only the languages you need (58, Arabic about 50 MB); in notes, from text selected in any app, from the camera or a photo, and as a floating bubble over other apps; optional history kept only on the device
 - Photo editor (new): crop and rotate, adjust, levels, filters with strength, photo on photo with an eraser, draw and text
 - Live transcription: offline speech to text from the microphone, phone audio (Android 10+) or an audio/video file; Arabic and English or translate to English; floating captions over other apps; save as a note
@@ -114,20 +114,23 @@ Notes can mix text, checklists, photos, hand drawings, voice recordings and Mark
 - Sound: sound meter, tuner, metronome, tone generator, sleep sounds, hearing test
 - Light & signals: flashlight with strobe, SOS and Morse, NFC reader, QR code maker
 - Time & prayer: focus timer, countdowns, breathing exercises, chess clock, prayer times with optional azan, Qibla
-- Calculate: calculator, unit converter, tip & percent, dates, color picker, GPA, BMI, loan, time zones, code converter, Roman numerals
+- Calculate: MegaMath (calculator and math solver with graphs, steps and a photo scanner), unit converter, tip & percent, dates, color picker, GPA, BMI, loan, time zones, code converter, Roman numerals
 - Money & markets: currency converter (160 currencies, works offline), USD/EGP and other currencies, gold per gram, EGX 30/70/100 and world markets, price notifications at times you choose
-- Generate & text: random, spin the wheel, team splitter, score keeper, counter, password generator, word counter, case converter, text to speech, Morse translator (reads light flashes with the camera too), hash generator
-- Device & PC: battery, network, speed test, network tools (ping, traceroute, DNS, port check), Wi-Fi analyzer, GPS status, Bluetooth finder, LAN scanner (names and MACs, add a PC to Wake PC), screen test, phone checkup, storage, device info, PC remote (touchpad and keyboard), PC chat (text and files both ways, nothing kept), PC power (lock, sleep, restart, shut down), remote desktop (to MegaDo for Windows' built-in server; saved PCs or connect once), Wake PC
+- Generate & text: whiteboard, random, spin the wheel, team splitter, score keeper, counter, password generator, word counter, case converter, text to speech, Morse translator (reads light flashes with the camera too), hash generator
+- Device & PC: battery, network, speed test, network tools (ping, traceroute, DNS, port check), Wi-Fi analyzer, GPS status, Bluetooth finder, LAN scanner (names and MACs, add a PC to Wake PC), screen test, phone checkup, storage, device info, PC remote (touchpad and keyboard), PC chat (text and files both ways, nothing kept), PC power (lock, sleep, restart, shut down), remote desktop (to MegaDo for Windows' built-in server; saved PCs or connect once), phone camera (the phone as the PC's webcam and microphone), folder sync (phone folders copied to the PC), Wake PC
+- Share screen (new): see and control this phone from a PC, another phone, any VNC viewer or a web browser, with an address and a password; an optional link for friends (through Cloudflare) works from anywhere and ends with the sharing
 - Pin favourites: they show on Today, in the app icon's shortcuts and in the Tools widget; any tool can go on the home screen as its own icon
 
 **MegaDo for Windows**
-- Today, tasks and lists, calendar, notes (with Scan & enhance, translation and PDF export), Health, alarms, reminders and 66 of the tools
+- Today, tasks and lists, calendar, notes (with Scan & enhance, translation and PDF export), Health, alarms, reminders and 69 of the tools
 - Quick add understands the same words as the phone, with the examples guide behind the sparkle
 - Offline translation in Tools → Translate and in the note editor
 - Offline live transcription (microphone, what plays on the PC, or a file) with floating captions, the photo editor, speed test, map distance & area, Bluetooth finder, sensor dashboard, screen flashlight, webcam magnifier and protractor
 - Same Google Drive sync as the phone; starts with Windows and waits in the tray; updates itself
 - Phone remote: control the PC from your phone over your own Wi-Fi
-- Built-in remote desktop server (nothing else to install): permanent password for your own devices, one-time passwords for a single session, and an optional service for the sign-in screen, lock screen and admin prompts; Tools → Remote desktop connects to another PC
+- Built-in remote desktop server (nothing else to install): permanent password for your own devices, one-time passwords for a single session, and an optional service for the sign-in screen, lock screen and admin prompts; Tools → Remote desktop connects to another PC, with file copying both ways, zoom, image quality and refresh rate
+- Browser access: see and control the PC from any web browser with an address and a password, or through an optional link for friends (Cloudflare) from anywhere
+- Remote desktop safety: a view-only password, a list of who may connect, lock or sign out when the last viewer leaves, and no answer at all on public networks unless you allow them
 
 **Everything else**
 - Two-way sync between your phone, tablet and PC through your own Google Drive, media included; choose what syncs (tasks, notes, alarms, saved timers, places, habits, health)
