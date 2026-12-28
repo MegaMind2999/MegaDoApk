@@ -118,7 +118,7 @@ Notes can mix text, checklists, photos, hand drawings, voice recordings and Mark
 - Money & markets: currency converter (160 currencies, works offline), USD/EGP and other currencies, gold per gram, EGX 30/70/100 and world markets, price notifications at times you choose
 - Generate & text: whiteboard, random, spin the wheel, team splitter, score keeper, counter, password generator, word counter, case converter, text to speech, Morse translator (reads light flashes with the camera too), hash generator
 - Device & PC: battery, network, speed test, network tools (ping, traceroute, DNS, port check), Wi-Fi analyzer, GPS status, Bluetooth finder, LAN scanner (names and MACs, add a PC to Wake PC), screen test, phone checkup, storage, device info, PC remote (touchpad and keyboard), PC chat (text and files both ways, nothing kept), PC power (lock, sleep, restart, shut down), remote desktop (to MegaDo for Windows' built-in server; saved PCs or connect once), phone camera (the phone as the PC's webcam and microphone), folder sync (phone folders copied to the PC), Wake PC
-- Share screen (new): see and control this phone from a PC, another phone, any VNC viewer or a web browser, with an address and a password; an optional link for friends (through Cloudflare) works from anywhere and ends with the sharing
+- Share screen: see, hear and control this phone from a PC, another phone, any VNC viewer or a web browser, with an address and a password; an optional link for friends (through Cloudflare) works from anywhere and ends with the sharing
 - Pin favourites: they show on Today, in the app icon's shortcuts and in the Tools widget; any tool can go on the home screen as its own icon
 
 **MegaDo for Windows**
